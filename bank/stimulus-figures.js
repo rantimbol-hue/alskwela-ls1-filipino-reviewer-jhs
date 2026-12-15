@@ -1,4 +1,4 @@
-/* JHS LS1 Filipino stimuli v4.1.1. Original classroom facsimiles, never live messages.
+/* JHS LS1 Filipino stimuli v4.1.2. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls1FilipinoFigures = (() => {
   const figures=new Map();
@@ -289,7 +289,8 @@ globalThis.ls1FilipinoFigures = (() => {
   sheet(86,'Dula  /  Sipi',['[Inilapag ni Nilo ang sirang parol.]','Nilo: "Ako ang nakasira nito. Aayusin ko at ako na rin ang magbabalik."','[Tinupad ni Nilo ang sinabi niya.]']);
   const report='Noong Sabado, naglinis ang mga residente sa plaza. Pinulot nila ang basura at inayos ang mga halaman. Sama-sama nilang nilinis ang paligid.';
   sheet(88,'Dalawang ulat',['#Ulat 1','*Paglilinis sa plaza','#Mga ginawa','Pinulot ng mga residente ang basura at inayos ang mga halaman.','#Buod','Sama-samang naglinis ang mga residente sa plaza noong Sabado.','#Ulat 2',report]);
-  sheet(89,'Balita  /  Unang pangungusap',['Isang makulay at masayang okasyon ang ganap na bumago sa kapalaran ng lahat.']);
+  sheet(89,'Balita  /  Unang pangungusap',['Isang makulay at masayang okasyon ang ganap na bumago sa kapalaran ng lahat.',
+    '#Tala ng reporter · kathang-isip','Araw ng pagbubukas — Martes','Pasilidad — evacuation center','Inilaan para sa 80 pamilya']);
   sheet(90,'Tala ng tagapagbalita',['#Pangyayari','Aksidente','#Bilang ng nasugatan','Hindi pa beripikado.']);
   sheet(91,'Kampanya sa pagbabakuna',['#Tanggapan ng kalusugan','Talaan ng bilang ng mga nabakunahan sa bawat araw.','#Pahayag ng isang residente','"Nagpunta ako sa sentro para magpabakuna."']);
   sheet(92,'Artikulo  /  Burador',['*Magtanim tayo!','Mas mahaba ang biyahe ng bus kaysa sa tren. Sa umaga umaalis ang bus at sa hapon naman ang tren.']);
