@@ -1,4 +1,4 @@
-/* JHS LS1 Filipino stimuli v4.1.2. Original classroom facsimiles, never live messages.
+/* JHS LS1 Filipino stimuli v4.1.4. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls1FilipinoFigures = (() => {
   const figures=new Map();
@@ -348,3 +348,44 @@ globalThis.ls1FilipinoFigures = (() => {
   sheet(120,'Vlog  /  El Filibusterismo',['#Paksa','Pag-abuso sa kapangyarihan noon at ngayon.','#Pangwakas','__________________________'],navy,video,'Tagapagsalita sa huling bahagi ng bidyo.');
   return figures;
 })();
+
+// Retain the illustration (or text-only stimulus) used by pre-update snapshots.
+((figures)=>{
+  function register(id,height,stimulus,description,draw){
+    const old=figures.get(id);
+    figures.set(id,{width:320,height,description,previous:{stimulus,figure:old},draw:g=>draw(g,old)});
+  }
+  register('LS1F-JHS-019',280,"“Sinuri ang sagot ng 60 kalahok gamit ang talatanungang may sampung tanong.”","Burador ng abstrak. Layunin — tukuyin ang nais na araw ng klase. Paraan — gumamit ng talatanungan. Resulta — 42 ang pumili ng Sabado. Kongklusyon — sa 60 sinarbey, mas gusto ng lahat ng mag-aaral sa bayan ang Sabado.",(g)=>{
+    g.box(0,0,320,280,"#eff6fa");
+    g.box(0,0,320,32,"#153456");
+    g.label("Burador ng abstrak",10,22,15,true,"#ffffff");
+    g.box(9,42,302,48,"#ffffff");
+    g.label("Layunin",18,60,13,true,"#006858");
+    g.label("Tukuyin ang nais na araw ng klase.",18,79,13,false,"#153456");
+    g.box(9,96,302,48,"#ffffff");
+    g.label("Paraan",18,114,13,true,"#006858");
+    g.label("Gumamit ng talatanungan.",18,133,13,false,"#153456");
+    g.box(9,150,302,48,"#ffffff");
+    g.label("Resulta",18,168,13,true,"#006858");
+    g.label("42 ang pumili ng Sabado.",18,187,13,false,"#153456");
+    g.box(9,204,302,66,"#ffffff");
+    g.label("Kongklusyon",18,222,13,true,"#006858");
+    g.label("May 60 sinarbey. Mas gusto ng lahat ng",18,241,13,false,"#153456");
+    g.label("mag-aaral sa bayan ang Sabado.",18,259,13,false,"#153456");
+  });
+  register('LS1F-JHS-118',226,"May mag-aaral na magbabahagi ng bidyo ng talumpati kung saan malinaw na nakikita ang ibang mag-aaral sa likuran.","Balangkas ng talumpati tungkol sa Florante at Laura. Paninindigan — sa ating pamayanan, dapat manaig ang malasakit sa kabila ng pagkakaiba ng paniniwala. Pangyayari — sinagip ni Aladin si Florante mula sa mga leon. Magkaiba ang kanilang paniniwala.",(g)=>{
+    g.box(0,0,320,226,"#eff6fa");
+    g.box(0,0,320,32,"#153456");
+    g.label("Talumpati • Florante at Laura",10,22,15,true,"#ffffff");
+    g.box(9,42,302,84,"#ffffff");
+    g.label("Paninindigan",18,60,13,true,"#006858");
+    g.label("Sa ating pamayanan, dapat manaig ang",18,79,13,false,"#153456");
+    g.label("malasakit sa kabila ng pagkakaiba ng",18,97,13,false,"#153456");
+    g.label("paniniwala.",18,115,13,false,"#153456");
+    g.box(9,132,302,84,"#ffffff");
+    g.label("Pangyayari sa akda",18,150,13,true,"#006858");
+    g.label("Sinagip ni Aladin si Florante mula sa",18,169,13,false,"#153456");
+    g.label("mga leon. Magkaiba ang kanilang",18,187,13,false,"#153456");
+    g.label("paniniwala.",18,205,13,false,"#153456");
+  });
+})(globalThis.ls1FilipinoFigures);

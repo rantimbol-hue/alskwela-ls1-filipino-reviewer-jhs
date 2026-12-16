@@ -1,10 +1,10 @@
 {
   "app": "JHS_LS1_Filipino",
-  "version": "4.1.2",
-  "build": "jhs-ls1-filipino-illustrated-v4-1-2",
+  "version": "4.1.4",
+  "build": "jhs-ls1-filipino-illustrated-v4-1-4",
   "report_type": "Three sections; score, start and finish times, elapsed duration; missed-answer LC hints",
   "banner": "home update control and footer verification",
-  "question_bank": "1.0.1 · approved corrections to LS1F-JHS-089, LS1F-JHS-052",
+  "question_bank": "1.0.3 · approved curriculum alignment for LS1F-JHS-018, LS1F-JHS-019, LS1F-JHS-099, LS1F-JHS-118",
   "footer_branding": "Developed by Ralph Anthony Timbol",
   "time_zone": "Asia/Manila (PHT)",
   "duration_definition": "Wall-clock elapsed time, including breaks"

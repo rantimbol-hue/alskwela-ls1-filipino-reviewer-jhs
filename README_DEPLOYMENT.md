@@ -1,10 +1,10 @@
 # ALSKwela JHS ALS A&E Reviewer — LS 1 Filipino
 
-Bank 1.0.1 updates LS1F-JHS-089, LS1F-JHS-052. New attempts use the corrections. Saved attempts retain their original questions and scoring. The foundation export’s original draft version and authoring statistics describe the source draft. See bank/manifest.json for the released bank version and checksum.
+Bank 1.0.3 updates LS1F-JHS-018, LS1F-JHS-019, LS1F-JHS-099, LS1F-JHS-118. New attempts use the approved curriculum alignment. Saved attempts retain their original questions and scoring. Original authoring statistics describe the source draft. See bank/manifest.json for the current version and checksum.
 
-## Illustrated reviewer v4.1.2
+## Illustrated reviewer v4.1.4
 
-Existing users can reopen the installed reviewer online or refresh its home screen once. Look for **Reviewer sa Filipino v4.1.2** and the offline confirmation. Keep the same browser and site data to preserve saved practice. If an older screen persists, open [the update checker](./verify-update-v3.html) online, select **Check and activate**, then open the reviewer.
+Existing users can reopen the installed reviewer online or refresh its home screen once. Look for **Reviewer sa Filipino v4.1.4** and the offline confirmation. Keep the same browser and site data to preserve saved practice. If an older screen persists, open [the update checker](./verify-update-v3.html) online, select **Check and activate**, then open the reviewer.
 
 This release checks for app updates on launch and reconnect. Use **Tingnan ang mga update** on the home screen to check manually. If **Buksan muli ang reviewer** appears, select it to open the installed update. During a quiz, finish or use **I-save at bumalik** first. The separate question-bank button checks for additional sets.
 

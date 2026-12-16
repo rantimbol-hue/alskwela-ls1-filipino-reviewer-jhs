@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "app_id": "JHS_LS1_Filipino",
-  "bank_version": "1.0.1",
+  "bank_version": "1.0.3",
   "trial_size": 40,
   "foundation_count": 120,
-  "foundation_sha256": "4ced1a069e7fd664d1b0f4a9ab74ffa01505ba2ea083d63abbfa965811c5b508",
+  "foundation_sha256": "123feaf80d1ca2056713554db676cb9138a395ba5d86902a36a553cd8a2f7d58",
   "foundation_sets": [
     "A",
     "B",
