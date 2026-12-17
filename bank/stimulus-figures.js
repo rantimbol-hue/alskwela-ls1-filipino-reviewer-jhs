@@ -1,4 +1,4 @@
-/* JHS LS1 Filipino stimuli v4.1.4. Original classroom facsimiles, never live messages.
+/* JHS LS1 Filipino stimuli v4.2.0. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls1FilipinoFigures = (() => {
   const figures=new Map();
@@ -389,3 +389,96 @@ globalThis.ls1FilipinoFigures = (() => {
     g.label("paniniwala.",18,205,13,false,"#153456");
   });
 })(globalThis.ls1FilipinoFigures);
+
+// Set D • Original simulated interfaces and records for offline practice.
+(function(){
+ const ink='#143653',teal='#087263',sky='#eaf4fa',white='#ffffff',mint='#d4f0e6',gold='#ffd36c',rust='#903f28'
+ const figures=globalThis.ls1FilipinoFigures
+ function add(n,height,title,paint){
+  figures.set('LS1F-JHS-'+n,{width:320,height,description:descriptions[n],draw(g){
+   const B=(x,y,w,h,c=white)=>g.box(x,y,w,h,c)
+   const T=(text,x,y,z=15,b=false,c=ink)=>g.label(text,x,y,z,b,c)
+   const F=(points,fill)=>g.path(points,{fill,closed:true})
+   B(0,0,320,height,sky);B(0,0,320,34,ink);T(title,12,23,16,true,white)
+   paint(B,T,F)
+  }})
+ }
+ const descriptions={
+  "139": "Burador ng abstrak\nLayunin — Tukuyin ang karaniwang paraan ng pagpasok sa paaralan.\nParaan — Nagtanong sa 30 mag-aaral.\nResulta — May 18 naglalakad, 8 nagbibisikleta at 4 na sumasakay ng jeep.\nKongklusyon — Mahusay magturo ang mga guro.",
+  "146": "Sa burador ng talambuhay ni Mang Isko, makikita siya sa tabi ng kompyuter. Nasa ibaba ang linyang “Matanda na siya, kaya tiyak na hindi siya marunong gumamit nito.”",
+  "147": "Sa talambuhay, si Nena ang bihasa sa pagkukumpuni at si Ben ang sanay sa pagtatala. Sa guhit A, katabi ni Ben ang liyabe at katabi ni Nena ang lapis at papel. Sa guhit B, katabi ni Nena ang liyabe at katabi ni Ben ang lapis at papel.",
+  "148": "Magkasamang magpapadala ng liham ang Aklatan ng Bayan at Samahan ng mga Guro. Sa unang burador ng ulunan, pangalan at sagisag lamang ng aklatan ang nakalagay.",
+  "149": "Bilang ng mga aklat na hiniram. Sa Enero, 36 ang hiniram. Sa Pebrero, 18 ang hiniram. Puna sa burador — “Tamad magbasa ang mga bata sa Pebrero.”",
+  "150": "Grap na may dalawang pahalang na parihaba. Pamagat — Gustong oras ng lahat ng taga-bayan. Sa 40 kasapi ng samahan ng mga tindero na sumagot, 25 ang pumili ng umaga at 15 ang pumili ng hapon.",
+  "152": "Sa burador para sa Noli Me Tangere, lahat ng nakabarong ay may tatak na “Tapat.” Sa burador para sa El Filibusterismo, lahat ng may tagpi ang damit ay may tatak na “Mapanlinlang.”",
+  "156": "Panukalang pag-aaral. Mula sa kahong “Tagal ng biyahe papasok” ay may palasong patungo sa “Dalas ng pagkahuli sa klase.” Wala pang nakalap na datos."
+}
+
+
+ function face(B,F,x,y,hair){
+ const dot=(a,b,r,c)=>F(Array.from({length:24},(_,i)=>[a+r*Math.cos(i*Math.PI/12),b+r*Math.sin(i*Math.PI/12)]),c)
+ F([[x-26,y+42],[x-23,y+25],[x,y+14],[x+23,y+25],[x+26,y+42]],teal)
+ dot(x,y,20,hair);dot(x,y+4,16,'#f4bf88')
+ dot(x-6,y+3,1.7,ink);dot(x+6,y+3,1.7,ink);B(x-4,y+11,8,1.5,rust)
+ }
+ add(139,284,'Burador ng abstrak',(B,T)=>{
+ let y=40
+ for(const [label,...rows] of [['Layunin','Tukuyin ang karaniwang paraan','ng pagpasok sa paaralan.'],['Paraan','Nagtanong sa 30 mag-aaral.'],['Resulta','18 ang naglalakad, 8 ang nagbibisikleta','at 4 ang sumasakay ng jeep.'],['Kongklusyon','Mahusay magturo ang mga guro.']]){
+ B(7,y,306,28+rows.length*18);T(label,15,y+18,14,true,teal)
+ rows.forEach((s,i)=>T(s,15,y+37+i*18,14));y+=32+rows.length*18}
+ })
+ add(146,192,'Talambuhay ni Mang Isko • Burador',(B,T,F)=>{
+ B(8,40,304,85);face(B,F,116,72,'#959fa9');B(68,114,188,6,ink)
+ B(171,55,81,48,ink);B(176,60,71,38,mint);B(206,103,11,11,ink);B(148,110,38,4,ink)
+ for(const x of [103,117]){B(x,69,13,1,ink);B(x,78,13,1,ink);B(x,69,1,10,ink);B(x+12,69,1,10,ink)}
+ T('“Matanda na siya, kaya tiyak na',17,150,16,true)
+ T('hindi siya marunong gumamit nito.”',17,173,16,true)
+ })
+ add(147,279,'Dalawang guhit para sa talambuhay',(B,T,F)=>{
+ T('Si Nena ang bihasa sa pagkukumpuni.',10,55,15)
+ T('Si Ben ang sanay sa pagtatala.',10,74,15)
+ for(let i=0;i<2;i++){
+ const y=82+i*98;B(7,y,306,93);B(7,y,32,93,ink);T(i?'B':'A',16,y+52,20,true,white)
+ for(let j=0;j<2;j++){
+ const x=85+132*j;face(B,F,x,y+26,ink);T(j?'Ben':'Nena',x-18,y+86,15,true)
+ const X=x+31,Y=y+18
+ if(j===i){
+ F([[X,Y+39],[X+15,Y+9],[X+15,Y],[X+19,Y-5],[X+21,Y+5],[X+28,Y+5],[X+30,Y-4],[X+34,Y+6],[X+29,Y+14],[X+22,Y+15],[X+7,Y+44]],ink)
+ }else{B(X,Y+5,29,37,sky);for(let l=0;l<3;l++)B(X+3,Y+12+l*8,20,2,teal)
+ F([[X+11,Y+34],[X+25,Y],[X+32,Y+4],[X+18,Y+34],[X+10,Y+39]],rust)}
+ }}
+ })
+ add(148,180,'Unang burador ng ulunan',(B,T,F)=>{
+ B(9,43,302,65);F([[20,57],[41,63],[41,94],[20,88]],teal);F([[44,63],[65,57],[65,88],[44,94]],teal)
+ T('Aklatan ng Bayan',78,82,21,true);B(15,101,290,2,teal)
+ T('Mga nagpadala ng liham',12,130,14,true,teal)
+ T('Aklatan ng Bayan at Samahan ng mga Guro',12,154,14)
+ })
+ function bars(B,T,names,values,max){
+ B(9,43,302,110)
+ for(let i=0;i<2;i++){let y=53+i*49;T(names[i],15,y+23,15,true);let w=174*values[i]/max;B(92,y,w,34,teal);T(String(values[i]),99+w,y+23,16,true)}
+ B(90,48,2,98,ink);T('0',86,166,13)
+ }
+ add(149,238,'Bilang ng mga aklat na hiniram',(B,T)=>{bars(B,T,['Enero','Pebrero'],[36,18],36);T('Puna sa burador',12,184,14,true,rust);T('“Tamad magbasa ang mga bata',12,205);T('sa Pebrero.”',12,224)})
+ add(150,226,'Gustong oras ng lahat ng taga-bayan',(B,T)=>{
+ bars(B,T,['Umaga','Hapon'],[25,15],25)
+ T('Mga sumagot',13,189,14,true,teal);T('40 kasapi ng samahan ng mga tindero',13,211,15)
+ })
+ add(152,212,'Susi sa mga guhit • Burador',(B,T,F)=>{
+ T('Noli Me Tangere',17,57,15,true);T('El Filibusterismo',177,57,15,true)
+ for(let i=0;i<2;i++){
+ const x=80+160*i;B(x-73,67,146,138)
+ F([[-19,0],[-9,0],[0,9],[9,0],[19,0],[47,15],[37,41],[25,35],[25,74],[-25,74],[-25,35],[-37,41],[-47,15]].map(([a,b])=>[x+a,b+76]),i?'#97bed3':'#f4d794')
+ if(i){B(x+2,119,17,20,rust);for(let l=0;l<4;l++)B(x+4+4*l,121,1,16,white)}
+ else{B(x-1,86,2,60,rust);for(let l=0;l<5;l++){B(x-13,94+l*9,7,2,rust);B(x+6,94+l*9,7,2,rust)}}
+ T(i?'May tagpi':'Barong',x-34,170,14)
+ T(i?'“Mapanlinlang”':'“Tapat”',x-(i?56:29),193,16,true)
+ }
+ })
+ add(156,192,'Panukalang pag-aaral',(B,T,F)=>{
+ B(13,44,294,42,mint);T('Tagal ng biyahe papasok',57,70,16,true)
+ F([[157,87],[163,87],[163,100],[171,100],[160,112],[149,100],[157,100]],ink)
+ B(13,114,294,42,mint);T('Dalas ng pagkahuli sa klase',48,141,16,true)
+ T('Wala pang nakalap na datos.',54,179,15)
+ })
+})();
