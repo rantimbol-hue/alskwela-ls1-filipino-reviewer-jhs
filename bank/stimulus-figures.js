@@ -1,4 +1,4 @@
-/* JHS LS1 Filipino stimuli v4.2.0. Original classroom facsimiles, never live messages.
+/* JHS LS1 Filipino stimuli v4.2.1. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls1FilipinoFigures = (() => {
   const figures=new Map();
