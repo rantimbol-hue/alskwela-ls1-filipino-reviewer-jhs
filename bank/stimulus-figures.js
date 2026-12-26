@@ -1,4 +1,4 @@
-/* JHS LS1 Filipino stimuli v4.2.1. Original classroom facsimiles, never live messages.
+/* JHS LS1 Filipino stimuli v4.2.2. Original classroom facsimiles, never live messages.
    Draw in the common 320-unit coordinate space used by SVG and the study PDF. */
 globalThis.ls1FilipinoFigures = (() => {
   const figures=new Map();
@@ -482,3 +482,35 @@ globalThis.ls1FilipinoFigures = (() => {
  T('Wala pang nakalap na datos.',54,179,15)
  })
 })();
+// Approved mobile and report illustrations. Saved trials retain their original context.
+((figures)=>{
+  figures.set('LS1F-JHS-068', {
+    width:320, height:290, description:"May apat na mungkahing pamuhatan. 1. Barangay Ilang, para sa Paaralang Mabini. 2. Barangay Ilang at Paaralang Mabini. 3. Paaralang Mabini, para sa Barangay Ilang. 4. Paaralang Mabini, sa tulong ng Barangay Ilang.",
+    previous:{stimulus:"Magkatuwang ang barangay at paaralan sa paglunsad ng proyekto.",figure:figures.get('LS1F-JHS-068')},
+    draw({box,label,path}) {
+      box(0.0,0.0,320.0,290.0,'#ffffff');
+      box(0.0,0.0,320.0,35.0,'#143653');
+      label("Mga mungkahing pamuhatan",12.0,24,17,true,'#ffffff');
+      box(4.0,42.0,312.0,56.0,'#edf5fa');
+      box(4.0,42.0,34.0,56.0,'#086c69');
+      label("1",16.25,76,17,true,'#ffffff');
+      label("Barangay Ilang",118.69,64,16,true,'#143653');
+      label("Para sa Paaralang Mabini",84.06,85,16,false,'#143653');
+      box(4.0,103.0,312.0,56.0,'#edf5fa');
+      box(4.0,103.0,34.0,56.0,'#086c69');
+      label("2",16.25,137,17,true,'#ffffff');
+      label("Barangay Ilang",118.69,125,16,true,'#143653');
+      label("at Paaralang Mabini",104.94,146,16,false,'#143653');
+      box(4.0,164.0,312.0,56.0,'#edf5fa');
+      box(4.0,164.0,34.0,56.0,'#086c69');
+      label("3",16.25,198,17,true,'#ffffff');
+      label("Paaralang Mabini",110.19,186,16,true,'#143653');
+      label("Para sa Barangay Ilang",92.44,207,16,false,'#143653');
+      box(4.0,225.0,312.0,56.0,'#edf5fa');
+      box(4.0,225.0,34.0,56.0,'#086c69');
+      label("4",16.25,259,17,true,'#ffffff');
+      label("Paaralang Mabini",110.19,247,16,true,'#143653');
+      label("Sa tulong ng Barangay Ilang",75.12,268,16,false,'#143653');
+    }
+  });
+})(globalThis.ls1FilipinoFigures);
